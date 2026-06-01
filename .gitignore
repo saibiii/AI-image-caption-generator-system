@@ -1,0 +1,8 @@
+__pycache__/
+flickr8k/
+saved_models/
+processed_data/
+*.h5
+*.pkl
+*.pth
+*.pt
